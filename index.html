@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Hospital Queue Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg">
+
+<div class="container">
+    <h2>Hospital Queue Management System</h2>
+
+    <input type="text" id="name" placeholder="Enter Patient Name">
+
+    <label class="emg">
+        <input type="checkbox" id="emergency"> Emergency Case
+    </label>
+
+    <button onclick="addPatient()">Add Patient</button>
+
+    <div class="card">
+        <p><b>Current Patient:</b> <span id="current">None</span></p>
+        <p><b>Next Patient:</b> <span id="next">None</span></p>
+        <p><b>Waiting Count:</b> <span id="count">0</span></p>
+    </div>
+
+    <button class="finish" onclick="finishConsultation()">Finish Consultation</button>
+
+    <h3>Queue List</h3>
+    <ul id="queueList"></ul>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
